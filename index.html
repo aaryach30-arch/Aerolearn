@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3f">
+  <title>AeroLearn — Explore Beyond Earth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">✦</span><span>AERO<span class="brand-light">LEARN</span></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="nav"><a href="#explore">Explore</a><a href="#lab">Research Lab</a><a href="#quiz">Quiz Arena</a><a href="#assistant">Ask AI</a></nav>
+  <a class="nav-cta" href="#explore">Start learning ↗</a>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> YOUR GATEWAY TO AEROSPACE</div>
+    <h1>Explore beyond<br>what you <span>know.</span></h1>
+    <p class="hero-sub">A curious mind. A universe of possibilities. Learn the science of flight, aircraft and space — one discovery at a time.</p>
+    <div class="hero-actions"><a class="button primary" href="#explore">Explore the universe <span>↗</span></a><a class="button ghost" href="#quiz">Take a quick quiz</a></div>
+    <div class="hero-stats"><div><strong>06</strong><small>Learning modules</small></div><div><strong>∞</strong><small>Questions to explore</small></div><div><strong>01</strong><small>Curious you</small></div></div>
+  </div>
+  <div class="hero-visual" aria-label="Decorative planet and orbit illustration"><div class="planet"><div class="planet-ring"></div><div class="planet-shade"></div></div><div class="satellite">✧</div><div class="float-label label-top">FLIGHT SYSTEMS <b>01 / 06</b></div><div class="float-label label-bottom">MISSION: DISCOVER <b>● LIVE</b></div></div>
+  <div class="scroll-note">SCROLL TO DISCOVER <span>↓</span></div>
+</section>
+<section class="section intro" id="explore">
+  <div class="section-head"><div><div class="eyebrow">01 — THE LEARNING DECK</div><h2>Big ideas. <span>Clear skies.</span></h2></div><p>Start with the fundamentals, then follow your curiosity into the science shaping tomorrow.</p></div>
+  <div class="module-grid" id="moduleGrid"></div>
+</section>
+<section class="feature-band" id="lab"><div class="feature-icon">⌁</div><div><div class="eyebrow">02 — EXPERIMENT • OBSERVE • IMPROVE</div><h2>Welcome to the <span>Research Lab.</span></h2><p>Turn concepts into questions. Try safe, low-cost classroom investigations and record what you discover.</p></div><a class="button light" href="#project">View starter experiment ↗</a></section>
+<section class="section project-section" id="project">
+  <div class="project-card"><div class="project-copy"><div class="eyebrow">LAB NOTEBOOK / PROJECT 001</div><h2>Does wing shape affect glide?</h2><p>Explore how wing geometry can influence how a paper glider travels. Change one design feature at a time, repeat your trials, and compare the results.</p><div class="tag-row"><span>BEGINNER FRIENDLY</span><span>LOW-COST</span><span>PHYSICS</span></div><ol><li>Make two paper gliders with different wing shapes.</li><li>Use the same launch position and gentle launch method.</li><li>Record flight distance for several trials.</li><li>Compare averages and explain possible sources of error.</li></ol><p class="safety-note">Safety: test in a clear indoor space, away from faces, roads, stairs and fragile objects. Never launch toward people or animals.</p></div><div class="lab-graphic"><div class="wing-shape">✈</div><div class="measurement"><span>OBSERVE</span><i></i><span>MEASURE</span><i></i><span>LEARN</span></div><div class="lab-caption">AERODYNAMICS / FIELD STUDY</div></div></div>
+</section>
+<section class="section quiz-section" id="quiz"><div class="section-head"><div><div class="eyebrow">03 — CHECK YOUR ORBIT</div><h2>Enter the <span>Quiz Arena.</span></h2></div><p>Five quick questions to test your aerospace fundamentals. Learn from every answer.</p></div>
+  <div class="quiz-card"><div class="quiz-top"><span id="quizProgress">QUESTION 01 / 05</span><span id="quizScore">SCORE: 0</span></div><div class="progress-track"><div id="progressFill"></div></div><h3 id="questionText"></h3><div id="answerOptions" class="answers"></div><p id="feedback" class="feedback" aria-live="polite"></p><button id="nextQuestion" class="button primary" disabled>Next question →</button></div>
+</section>
+<section class="assistant-section" id="assistant"><div class="assistant-orb">✦</div><div class="assistant-copy"><div class="eyebrow">04 — YOUR CURIOSITY, SUPPORTED</div><h2>Questions are the<br><span>start of discovery.</span></h2><p>Ask about lift, drag, propulsion, satellites or any aerospace concept. The built-in study assistant can explain ideas in student-friendly language.</p><div class="privacy-note">Demo mode is active. Connect a secure server endpoint to enable live AI answers. Never put a private API key in browser code.</div></div>
+  <div class="chat-card"><div class="chat-head"><span class="status-dot"></span><div><b>AeroBot</b><small>STUDY ASSISTANT</small></div><span class="bot-star">✦</span></div><div class="chat-messages" id="chatMessages"><div class="bot-message">Hi, explorer! I'm AeroBot. Ask me an aerospace question and I'll help you understand the idea. 🚀</div></div><form id="chatForm"><input id="chatInput" maxlength="500" placeholder="e.g. What creates lift?" autocomplete="off" aria-label="Ask AeroBot"><button aria-label="Send message">➤</button></form><div class="chat-foot">STUDENT LEARNING MODE · DEMO RESPONSES</div></div>
+</section>
+<section class="section progress-section"><div class="section-head"><div><div class="eyebrow">05 — YOUR FLIGHT LOG</div><h2>Your learning, <span>in motion.</span></h2></div><p>Your completed modules and quiz best score are saved on this device.</p></div><div class="progress-panel"><div><strong id="completedCount">0</strong><span>MODULES COMPLETED</span></div><div><strong id="bestScore">0/5</strong><span>BEST QUIZ SCORE</span></div><div><strong id="streakLabel">READY</strong><span>MISSION STATUS</span></div><button class="text-button" id="resetProgress">Reset progress ↻</button></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">✦</span><span>AERO<span class="brand-light">LEARN</span></span></a><p>Made for curious minds looking up.</p><span>© 2026 AEROLEARN · LEARN • QUESTION • DISCOVER</span></footer>
+<div class="modal" id="lessonModal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="eyebrow" id="lessonEyebrow">LEARNING MODULE</div><h2 id="lessonTitle"></h2><p id="lessonDescription"></p><div class="lesson-fact" id="lessonFact"></div><button class="button primary" id="completeLesson">Mark as completed ✓</button></div></div>
+<script src="app.js"></script>
+</body></html>
